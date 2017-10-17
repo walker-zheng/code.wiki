@@ -1,0 +1,27 @@
+ 1. boost[core]:x64-windows
+ 2. bzip2[core]:x64-windows
+ 3. c-ares[core]:x64-windows
+ 4. cpp-redis[core]:x64-windows
+ 5. cpprestsdk[core]:x64-windows
+ 6. double-conversion[core]:x64...
+ 7. evpp[core]:x64-windows
+ 8. expat[core]:x64-windows
+ 9. folly[core]:x64-windows
+10. gflags[core]:x64-windows
+11. glog[core]:x64-windows
+12. grpc[core]:x64-windows
+13. gtest[core]:x64-windows
+14. libevent[core]:x64-windows
+15. liblzma[core]:x64-windows
+16. lz4[core]:x64-windows
+17. nlohmann-json[core]:x64-win...
+18. openssl[core]:x64-windows
+19. pcre[core]:x64-windows
+20. poco[core]:x64-windows
+21. protobuf[core]:x64-windows
+22. range-v3[core]:x64-windows
+23. snappy[core]:x64-windows
+24. sqlite3[core]:x64-windows
+25. tinythread[core]:x64-windows
+26. websocketpp[core]:x64-windows
+27. zlib[core]:x64-windows
