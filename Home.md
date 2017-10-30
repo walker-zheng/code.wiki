@@ -6,4 +6,5 @@
 * [其他工具](其他工具)
 * [阅读列表](阅读列表)
 * [火狐扩展](火狐扩展)
+* [chrome扩展](chrome扩展)
 * aws被qiang，修改hosts: `219.76.4.4      github-cloud.s3.amazonaws.com`
