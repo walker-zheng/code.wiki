@@ -1,8 +1,9 @@
 ## gitbook & github wiki 对比
 
-* [vcpkg](vcpkg)
-* [firefox扩展](firefox扩展)
 * [chrome扩展](chrome扩展)
+* [firefox扩展](firefox扩展)
+* [vcpkg](vcpkg)
+* [vs扩展](vs扩展)
 * [好用的开源库](好用的开源库)
 * [工具](工具)
 * [其他工具](其他工具)
