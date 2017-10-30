@@ -1,5 +1,5 @@
+- vcpkg list
 ```
-walker@walker-pc[mingw64]:~ $ vcpkg list
 boost:x64-windows           1.64-5           Peer-reviewed portable C++ source libraries
 bzip2:x64-windows           1.0.6-1          High-quality data compressor.
 c-ares:x64-windows          1.13.0-1         A C library for asynchronous DNS requests
@@ -29,4 +29,32 @@ tacopie:x64-windows         2.4.1-2          Tacopie is a TCP Client & Server C+
 tinythread:x64-windows      1.1-1            Implements a fairly compatible subset of the C++1...
 websocketpp:x64-windows     0.7.0            Library that implements RFC6455 The WebSocket Pro...
 zlib:x64-windows            1.2.11           A compression library
+```
+- vcpkg other
+```
+asio
+beast
+benchmark
+boost-di
+catch
+celero
+clockutils
+corrade
+cpp-redis
+cpprestsdk
+cppunit
+cpr
+dirent
+eastl
+evpp
+flatbuffers
+fmt
+folly
+gtest
+imgui
+libuv
+libwebsockets
+nana
+string-theory
+tbb
 ```
