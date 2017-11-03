@@ -1,5 +1,6 @@
 * [chrome扩展](chrome扩展)
 * [firefox扩展](firefox扩展)
+* [msys2安装包](msys2安装包)
 * [vcpkg](vcpkg)
 * [vs扩展](vs扩展)
 * [好用的开源库](好用的开源库)
