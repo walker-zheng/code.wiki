@@ -1,5 +1,3 @@
-## gitbook & github wiki 对比
-
 * [chrome扩展](chrome扩展)
 * [firefox扩展](firefox扩展)
 * [vcpkg](vcpkg)
