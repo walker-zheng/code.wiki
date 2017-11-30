@@ -7,4 +7,5 @@
 * [工具](工具)
 * [其他工具](其他工具)
 * [阅读列表](阅读列表)
+* [简历修改](简历修改)
 * aws被qiang，修改hosts: `219.76.4.4      github-cloud.s3.amazonaws.com`
