@@ -4,7 +4,8 @@
   - **vcpkg** :    
       `vcpkg install grpc:x64-windows && vcpkg integrate install`
   - **choco & cmake** : [vs,git]   
-      `choco install activeperl golang yasm && cmake .. -G "Visual Studio 15 2017" -DCMAKE_BUILD_TYPE=Release && cmake --build .`
+      `choco install activeperl golang yasm`    
+      `cmake .. -G "Visual Studio 15 2017" -DCMAKE_BUILD_TYPE=Release && cmake --build .`
   - 使用：
     - 编译proto时，**grpc_cpp_plugin** 要写全路径(mingw64/windows)
     - 修改 **CMakeLists.txt** 中    
