@@ -1,0 +1,1 @@
+![strokeit配置](img/strokeit.png)
