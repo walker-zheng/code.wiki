@@ -8,7 +8,7 @@
 * [vs扩展](vs扩展)
 * [好用的开源库](好用的开源库)
 * [vscode配置](vscode配置)
-* [grpc编译](grpc编译)
-* [strokeit配置](strokeit)
+* [grpc](grpc)
+* [strokeit](strokeit)
 ## 其他
 * aws被qiang，修改hosts: `219.76.4.4      github-cloud.s3.amazonaws.com`
