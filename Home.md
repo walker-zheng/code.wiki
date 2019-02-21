@@ -14,3 +14,9 @@
 * [strokeit](strokeit)
 ## 其他
 * aws被qiang，修改hosts: `219.76.4.4      github-cloud.s3.amazonaws.com`
+## todo
+- [] excel技术学习
+- [] 工作任务
+  - [] review
+  - [] test
+  - [] discuss
