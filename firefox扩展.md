@@ -1,1 +1,0 @@
-![火狐扩展](img/hello.png)
